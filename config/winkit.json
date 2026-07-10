@@ -1,0 +1,21 @@
+{
+  "devTools": [
+    { "name": "Git",     "command": "git",     "versionArgs": ["--version"] },
+    { "name": "uv",      "command": "uv",      "versionArgs": ["--version"] },
+    { "name": "Docker",  "command": "docker",  "versionArgs": ["--version"] },
+    { "name": "kubectl", "command": "kubectl", "versionArgs": ["version", "--client", "--output=yaml"] },
+    { "name": "Python",  "command": "python",  "versionArgs": ["--version"] },
+    { "name": "CMake",   "command": "cmake",   "versionArgs": ["--version"] }
+  ],
+  "wingetPackages": [
+    "Git.Git",
+    "astral-sh.uv",
+    "Kitware.CMake",
+    "Microsoft.PowerShell"
+  ],
+  "thresholds": {
+    "diskFreePercentWarn": 20,
+    "diskFreePercentCritical": 10,
+    "memoryFreePercentWarn": 15
+  }
+}
